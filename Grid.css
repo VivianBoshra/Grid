@@ -1,0 +1,58 @@
+:root {
+    --margin: 20px;
+    --div_color: #2196f3;
+    --text_color: hsl(217, 68%, 96%);
+
+}
+
+
+.container {
+    width: min-content;
+    
+    padding: var(--margin);
+    display: grid;
+    grid-template-rows: 50px 20px 50px 20px 50px 20px 50px 20px 50px 20px 50px;
+    grid-template-columns: 400px 20px 400px 20px 400px;
+
+}
+
+.container>div {
+    background-color: var(--div_color);
+    color: var(--text_color);
+    font-weight: bold;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.it1 {
+    grid-area: 1 / 1 / 2 / 6;
+}
+
+.it2 {
+    grid-area: 3/ 1 / 4 / 4;
+}
+
+.it3 {
+    grid-area: 3 / 5 / 4 / 6;
+}
+
+.it4 {
+    grid-area: 5/1 /6 /2;
+}
+
+.it5 {
+    grid-area: 5/3 /10 /6;
+}
+
+.it6 {
+    grid-area: 7/1 /8 /2;
+}
+
+.it7 {
+    grid-area: 9/1 /10 /2;
+}
+
+.it8 {
+    grid-area: 11 / 1 / 12 / 6;
+}
